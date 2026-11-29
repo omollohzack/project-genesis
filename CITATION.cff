@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or build on the design, please cite the paper below."
+title: "Project Genesis"
+url: "https://github.com/omollohzack/project-genesis"
+license: MIT
+authors:
+  - family-names: "Omollo"
+    given-names: "Odiwuor Zacharia"
+    orcid: "https://orcid.org/0009-0000-5988-0039"
+preferred-citation:
+  type: generic
+  title: "The Inhabitants Belong to the World, Not the Model"
+  authors:
+    - family-names: "Omollo"
+      given-names: "Odiwuor Zacharia"
+      orcid: "https://orcid.org/0009-0000-5988-0039"
+  doi: "10.5281/zenodo.24231543"
+  url: "https://doi.org/10.5281/zenodo.24231543"
+  year: 2026
+  month: 11
+  publisher:
+    name: "Zenodo"
