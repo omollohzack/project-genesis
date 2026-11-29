@@ -6,6 +6,12 @@
 
 Project Genesis explores a world inhabited by autonomous agents with durable identities, memories, relationships, and goals. Humans can observe and participate while the inhabitants continue to develop within the simulation.
 
+## Paper
+
+Omollo, O. Z. (2026). *The Inhabitants Belong to the World, Not the Model* — the Project Genesis design paper. Zenodo. https://doi.org/10.5281/zenodo.24231543
+
+If you use this software or build on the design, please cite the paper — see [CITATION.cff](CITATION.cff).
+
 ## Founding principles
 
 - **Identity belongs to Genesis.** Agent identity, memory, goals, and history are independent of the model provider.
